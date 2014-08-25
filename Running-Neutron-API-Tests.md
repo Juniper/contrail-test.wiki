@@ -17,5 +17,12 @@ Refer sanity_params.ini.sample and sanity_testbed.json.sample to create sanity_p
 
 Optionally(-m option), the html report generated can be e-mailed 
 
+To discover and run scripts using testtools or subunit independently, 
+
+    cd contrail-test
+    export PYTHONPATH=$PATH:$PWD/scripts:$PWD/fixtures
+    export TEST_CONFIG_FILE=sanity_params.ini
+    python -m testtools.run discover -s scripts/neutron/ -l
+
 For any help, send a mail to vjoshi@juniper.net or ask-contrail@juniper.net
 
