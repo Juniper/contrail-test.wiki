@@ -1,4 +1,3 @@
-# Running Neutron Tempest validation
 
 Users could manually populate tempest.conf and run the below selected tests or choose to auto-populate tempest.conf using the below steps 
 
