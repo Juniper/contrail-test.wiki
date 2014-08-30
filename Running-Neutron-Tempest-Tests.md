@@ -1,6 +1,7 @@
-
 Users could manually populate tempest.conf and run the below selected tests or choose to auto-populate tempest.conf using the below steps 
 
+    git clone https://github.com/Juniper/tempest
+    cd tempest
     export TEMPEST_DIR=<path of checked out tempest code> 
     export WORKSPACE=TEMPEST_DIR
     export KEYSTONE_SERVICE_HOST=<IP of keystone 
