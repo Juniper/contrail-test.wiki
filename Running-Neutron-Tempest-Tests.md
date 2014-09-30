@@ -6,7 +6,7 @@ Users could manually populate tempest.conf and run the below selected tests or c
     cd tempest
 
     sudo apt-get update
-    sudo apt-get install git python2.7-dev libxml2 libxml2-dev libxslt-dev python-pip
+    sudo apt-get install git python2.7-dev libxml2 libxml2-dev libxslt-dev python-pip libffi-dev sshpass
     pip install virtualenv
     easy_install lxml
     easy_install junitxml
@@ -14,7 +14,7 @@ Users could manually populate tempest.conf and run the below selected tests or c
 
 #Set environment for the run
     export TEMPEST_DIR=<path of checked out tempest code> 
-    export WORKSPACE=TEMPEST_DIR
+    export WORKSPACE=$TEMPEST_DIR
     export KEYSTONE_SERVICE_HOST=<IP of keystone 
     export PUBLIC_NETWORK_NAME="public_net"
     export PUBLIC_NETWORK_SUBNET="10.204.219.200/29"
@@ -31,7 +31,13 @@ Users could manually populate tempest.conf and run the below selected tests or c
     
     export TENANT_ISOLATION=true
     cd $TEMPEST_DIR
-    source /etc/contrail/openstackrc
+    # openstacrc 
+    export OS_USERNAME=admin
+    export OS_PASSWORD=contrail123
+    export OS_TENANT_NAME=admin
+    export OS_AUTH_URL=http://$KEYSTONE_SERVICE_HOST:5000/v2.0/
+    export OS_NO_CACHE=1
+    
     rm -f $WORKSPACE/result.xml
     
 #run neutron tempest cases
