@@ -25,6 +25,9 @@ Users could manually populate tempest.conf and run the below selected tests or c
     export HTTP_IMAGE_PATH="http://10.204.216.51/images/cirros/cirros-0.3.1-x86_64-uec.tar.gz"
     KEYSTONE_SERVICE_HOST_USER="root"
     KEYSTONE_SERVICE_HOST_PASSWORD="c0ntrail123"
+    export API_SERVER_IP=<IP of Contrail Config node>
+    export API_SERVER_HOST_USER="root"
+    export API_SERVER_HOST_PASSWORD="c0ntrail123"
     
     export TENANT_ISOLATION=true
     cd $TEMPEST_DIR
