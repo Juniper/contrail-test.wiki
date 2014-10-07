@@ -7,10 +7,6 @@ Users could manually populate tempest.conf and run the below selected tests or c
 
     sudo apt-get update
     sudo apt-get install git python2.7-dev libxml2 libxml2-dev libxslt-dev python-pip libffi-dev sshpass
-    pip install virtualenv
-    easy_install lxml
-    easy_install junitxml
-    python setup.py install
 
 #Set environment for the run
     export TEMPEST_DIR=<path of checked out tempest code> 
