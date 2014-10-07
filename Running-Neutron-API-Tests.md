@@ -6,8 +6,6 @@ To run tests for these :
     git checkout master
 
  
-Note : test_parallelism branch will be merged to master and R1.10 branches of Juniper contrail-test repo asap
-
 Refer sanity_params.ini.sample and sanity_testbed.json.sample to create sanity_params.ini and sanity_testbed.json
  
 
