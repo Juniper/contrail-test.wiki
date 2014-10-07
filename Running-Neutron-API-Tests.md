@@ -3,7 +3,7 @@ Additional neutron API support is added from R1.10 onwards.
 To run tests for these : 
  
     git clone https://github.com/bhushana/contrail-test
-    git checkout test_parallelism
+    git checkout master
 
  
 Note : test_parallelism branch will be merged to master and R1.10 branches of Juniper contrail-test repo asap
