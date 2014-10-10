@@ -41,3 +41,6 @@ Run Contrail test suite
 *   -T, --tags               Only run tests taged with tags
 *   -- [TESTROPTIONS]        After the first '--' you can pass arbitrary arguments to testr
 
+Test logs will be saved at contrail-tests/logs directory.
+There will be multiple logs directory , one log file per test class ran
+
