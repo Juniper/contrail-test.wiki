@@ -7,15 +7,16 @@ https://github.com/bhushana/contrail-fabric-utils/
 
 To run tests , we have a shell script as below
 
-```run_tests.sh```
+``` run_tests.sh ```
 
 To run sanity tests in parallel
 
-```./run_tests.sh -s -m -U ```
+``` ./run_tests.sh -s -m -U ```
 
 run_tests.sh options
 
-``` root@nodea11:~/home/sandipd/testr_bhushana_fork/contrail-test# ./run_tests.sh --help
+``` 
+root@nodea11:~/home/sandipd/testr_bhushana_fork/contrail-test# ./run_tests.sh --help
 Usage: ./run_tests.sh [OPTION]...
 Run Contrail test suite
 
