@@ -12,10 +12,6 @@ To run tests , we have a shell script as below
 To run sanity tests in parallel
 
 ```./run_tests.sh -s -m -U ```
-  * -s : sanity
-*   -m : send mail
-*   -U : upload results 
-
 run_tests.sh options
 ```
 root@nodea11:~/home/sandipd/testr_bhushana_fork/contrail-test# ./run_tests.sh --help
