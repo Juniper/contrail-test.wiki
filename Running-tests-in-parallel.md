@@ -4,15 +4,11 @@ To run tests , we have a shell script as below
 
 ``` 
 git clone git@github.com:Juniper/contrail-test.git
-cd contrail-test; ./run_tests.sh 
+cd contrail-test; ./run_tests.sh -s -m -U
 ```
-Before above we need to tun fab setup_test_env from 
+Before above we need to run fab setup_test_env from 
 
 https://github.com/bhushana/contrail-fabric-utils/
-
-To run sanity tests in parallel
-
-``` ./run_tests.sh -s -m -U ```
 
 run_tests.sh options
 
