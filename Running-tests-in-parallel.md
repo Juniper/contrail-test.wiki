@@ -1,13 +1,14 @@
 ### Branch
-https://github.com/bhushana/contrail-test/
-
-We need to tun fab setup_test_env from 
-
-https://github.com/bhushana/contrail-fabric-utils/
 
 To run tests , we have a shell script as below
 
-``` run_tests.sh ```
+``` 
+git clone git@github.com:Juniper/contrail-test.git
+cd contrail-test; ./run_tests.sh 
+```
+Before above we need to tun fab setup_test_env from 
+
+https://github.com/bhushana/contrail-fabric-utils/
 
 To run sanity tests in parallel
 
