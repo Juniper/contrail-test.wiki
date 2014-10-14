@@ -46,8 +46,9 @@ git clone https://github.com/bhushana/contrail-fabric-utils/
 fab run_sanity:sanity
 fab run_sanity:ci_sanity
 fab run_sanity:quick_sanity
-These will run tests in parallel
 ```
+These will run tests in parallel
+
 To run tests in sequential from this repo,go to the target machine and run the follwoing
 ```
 cd contrail-test; ./run_tests.sh -s -m -U -t
