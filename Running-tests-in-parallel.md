@@ -1,9 +1,9 @@
 ### Branch
 
-To run tests , we have a shell script as below
+To run tests , we have a shell script as below.
+We need to go to the target machine and run the following command
 
 ``` 
-git clone git@github.com:Juniper/contrail-test.git
 cd contrail-test; ./run_tests.sh -s -m -U
 ```
 Before above we need to run fab setup_test_env from 
@@ -38,3 +38,17 @@ Run Contrail test suite
 ```
 Test logs will be saved at contrail-tests/logs directory.
 There will be multiple logs directory , one log file per test class ran
+
+We can run sanity,ci_sanity,quick_sanity with fab as well.
+```
+git clone https://github.com/bhushana/contrail-fabric-utils/
+
+fab run_sanity:sanity
+fab run_sanity:ci_sanity
+fab run_sanity:quick_sanity
+These will run tests in parallel
+```
+To run tests in sequential from this repo,go to the target machine and run the follwoing
+```
+cd contrail-test; ./run_tests.sh -s -m -U -t
+```
