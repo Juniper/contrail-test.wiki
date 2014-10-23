@@ -22,7 +22,7 @@ Optionally(-m option), the html report generated can be e-mailed
 To discover and run scripts using testtools or subunit independently, 
 
     cd contrail-test
-    export PYTHONPATH=$PATH:$PWD/scripts:$PWD/fixtures
+    export PYTHONPATH=$PATH:$PWD:$PWD/scripts:$PWD/fixtures
     export TEST_CONFIG_FILE=sanity_params.ini
     python -m testtools.run discover -s scripts/neutron/ -l
 
