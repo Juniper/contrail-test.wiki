@@ -13,6 +13,16 @@ Refer sanity_params.ini.sample and sanity_testbed.json.sample to create sanity_p
     export OS_TEST_PATH=./scripts/neutron
     ./run_tests -t
 
+To run all tests of neutron : 
+
+    cd contrail-test
+    ./run_tests -F neutron -m -U 
+
+The corresponding tests would be located in contrail-test/scripts/neutron and contrail-test/serial_scripts/neutron
+
+    -m : Send the test results to mail id mentioned in sanity_params.ini
+    -U : Upload the logs to webserver in sanity_params.ini
+
 To run a specific test : 
  
     ./run_tests.sh  -- test_routers.TestRouters.test_basic_router_behavior
