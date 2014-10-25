@@ -10,6 +10,12 @@ Before above we need to run fab setup_test_env from
 
 https://github.com/bhushana/contrail-fabric-utils/
 
+Also please add the images before running tests in parallel.Parallel download of images may give some trouble
+
+```
+fab add_basic_images
+```
+
 run_tests.sh options
 
 ``` 
