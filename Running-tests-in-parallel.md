@@ -59,3 +59,11 @@ To run tests in sequential from this repo,go to the target machine and run the f
 ```
 cd contrail-test; ./run_tests.sh -s -m -U -t
 ```
+To run tests from a particular directory
+
+```
+cd contrail-test; ./run_tests.sh -F '<test_directory_name>'
+For example
+cd contrail-test; ./run_tests.sh -F 'vm_regression'
+```
+The above command will run only tests from 'vm_regression' in scripts/serial_scripts folder
