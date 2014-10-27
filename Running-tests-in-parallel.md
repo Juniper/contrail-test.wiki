@@ -1,5 +1,8 @@
 ### Branch
-
+Please clone the test code from 
+```
+https://github.com/bhushana/contrail-test
+```
 To run tests , we have a shell script as below.
 We need to go to the target machine and run the following command
 
