@@ -6,8 +6,15 @@ To run tests for these :
     git checkout master
 
  
-Refer sanity_params.ini.sample and sanity_testbed.json.sample to create sanity_params.ini and sanity_testbed.json
+Refer sanity_params.ini.sample and sanity_testbed.json.sample to create sanity_params.ini and sanity_testbed.json OR
+do the following:
+
+    git clone https://github.com/bhushana/contrail-fabric-utils
+    cd contrail-fabric-utils
+    echo "test_repo_dir=/path/to/contrail-test" >> fabrc
+    fab -c fabrc setup_test_env
  
+Then
 
     cd contrail-test
     export OS_TEST_PATH=./scripts/neutron
