@@ -70,3 +70,5 @@ For example
 cd contrail-test; ./run_tests.sh -F 'vm_regression'
 ```
 The above command will run only tests from 'vm_regression' in scripts/serial_scripts folder
+
+The results of the tests will also be stored in contrail-test/result.xml 
