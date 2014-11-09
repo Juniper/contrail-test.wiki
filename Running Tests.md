@@ -102,4 +102,4 @@ apt-get install tcpdump ant patch ant-junit ant-trax
 ### Related Stuff
 [Running Neutron API Tests](https://github.com/Juniper/contrail-test/wiki/Running-Neutron-API-Tests)
 
-[Test Discover and running Individual tests](https://github.com/Juniper/contrail-test/wiki/Test-Discovery-and-individual-execution)
+[Test Discovery and running Individual tests](https://github.com/Juniper/contrail-test/wiki/Test-Discovery-and-individual-execution)
