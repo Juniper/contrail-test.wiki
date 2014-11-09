@@ -1,4 +1,5 @@
-For running tests from Releases 2.0 onwards, the test infra was updated. It allows for 
+Outlined below are the steps for running tests from Releases 2.0 onwards. 
+It includes an updated contrail-test infra which allows for 
 
 * Better organization of test suites and utilities for easier use
 * Ability to run tests in parallel as well as in serial mode
@@ -97,3 +98,8 @@ yum install tcpdump ant patch ant-junit ant-trax
 pip install fixtures testtools testresources selenium pyvirtualdisplay testrepository junitxml pytun pexpect
 apt-get install tcpdump ant patch ant-junit ant-trax
 ```
+
+### Related Stuff
+[Running Neutron API Tests](https://github.com/Juniper/contrail-test/wiki/Running-Neutron-API-Tests)
+
+[Test Discover and running Individual tests](https://github.com/Juniper/contrail-test/wiki/Test-Discovery-and-individual-execution)
