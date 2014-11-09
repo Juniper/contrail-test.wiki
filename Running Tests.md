@@ -6,6 +6,7 @@ It includes an updated contrail-test infra which allows for
 * Enhanced reporting and logging
 * Results to be stored in result.xml in Junit Test report format
 to be later readable by tools like Jenkins
+* Test runner similar to Tempest 
 
 
 ## Steps
