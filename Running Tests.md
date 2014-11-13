@@ -39,24 +39,25 @@ root@nodea11:~/contrail-test# ./run_tests.sh --help
 Usage: ./run_tests.sh [OPTION]...
 Run Contrail test suite
 
-  * -V, --virtual-env        Always use virtualenv.  Install automatically if not present
-*   -N, --no-virtual-env     Don't use virtualenv.  Run tests in local environment
-*   -n, --no-site-packages   Isolate the virtualenv from the global Python environment
-*   -f, --force              Force a clean re-build of the virtual environment. Useful when dependencies have been added.
-*   -u, --update             Update the virtual environment with any newer package versions
-*   -U, --upload             Upload test logs
-*   -s, --sanity             Only run sanity tests
-*   -t, --serial             Run testr serially
-*   -C, --config             Config file location
-*   -h, --help               Print this usage message
-*   -d, --debug              Run tests with testtools instead of testr. This allows you to use PDB
-*   -l, --logging            Enable logging
-*   -L, --logging-config     Logging config file location.  Default is logging.conf
-*   -r, --result-xml         Path of Junitxml report to  dbe generated
-*   -m, --send-mail          Send the report at the end 
-*   -F, --features           Only run tests from features listed
-*   -T, --tags               Only run tests tagged with tags (ex : sanity, ci_sanity, quick_sanity )
-*   -- [TESTROPTIONS]        After the first '--' you can pass arbitrary arguments to tester
+  -V, --virtual-env        Always use virtualenv.  Install automatically if not present
+  -N, --no-virtual-env     Don't use virtualenv.  Run tests in local environment
+  -n, --no-site-packages   Isolate the virtualenv from the global Python environment
+  -f, --force              Force a clean re-build of the virtual environment. Useful when dependencies have been added.
+  -u, --update             Update the virtual environment with any newer package versions
+  -U, --upload             Upload test logs
+  -s, --sanity             Only run sanity tests
+  -t, --parallel           Run testr in parallel
+  -C, --config             Config file location
+  -h, --help               Print this usage message
+  -d, --debug              Run tests with testtools instead of testr. This allows you to use PDB
+  -l, --logging            Enable logging
+  -L, --logging-config     Logging config file location.  Default is logging.conf
+  -r, --result-xml         Path of Junitxml report to be generated
+  -m, --send-mail          Send the report at the end
+  -F, --features           Only run tests from features listed
+  -T, --tags               Only run tests taged with tags
+  -c, --concurrency        Number of threads to be spawned
+  -- [TESTROPTIONS]        After the first '--' you can pass arbitrary arguments to testr
 ```
 Test logs will be saved at contrail-tests/logs directory.
 There will be multiple logs directory , one log file per test class ran
@@ -71,7 +72,7 @@ fab run_sanity:quick_sanity
 ```
 These will run tests in parallel
 
-To run tests in sequential, add the option "-t"
+By default run_tests.sh would run tests in serial .To run tests in parallel, add the option "-t"
 ```
 cd contrail-test; ./run_tests.sh -s -m -U -t
 ```
