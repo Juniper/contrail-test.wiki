@@ -93,11 +93,11 @@ Install the below python Packages
 
 ```
 # Centos
-pip install fixtures testtools testresources discover unittest2 selenium pyvirtualdisplay testrepository junitxml pytun pexpect
+pip install fixtures testtools==1.1.0 testresources discover unittest2 selenium pyvirtualdisplay testrepository junitxml pytun pexpect
 yum install tcpdump ant patch ant-junit ant-trax
 
 # Ubuntu
-pip install fixtures testtools testresources selenium pyvirtualdisplay testrepository junitxml pytun pexpect
+pip install fixtures testtools==1.1.0 testresources selenium pyvirtualdisplay testrepository junitxml pytun pexpect
 apt-get install tcpdump ant patch ant-junit ant-trax
 ```
 
