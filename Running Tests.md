@@ -14,6 +14,11 @@ Please clone the test code from
 ```
 https://github.com/Juniper/contrail-test
 ```
+And fabric code from 
+```
+git clone https://github.com/Juniper/contrail-fabric-utils/
+```
+
 The testbed details need to be populated in sanity_params.ini and sanity_testbed.json and necessary python packages need to be installed. 
 fab setup_test_env automates this task 
 ```
