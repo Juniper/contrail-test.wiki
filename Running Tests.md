@@ -77,10 +77,16 @@ fab run_sanity:quick_sanity
 ```
 These will run tests in parallel
 
-By default run_tests.sh would run tests in serial .To run tests in parallel, add the option "-t"
+By default run_tests.sh would run tests in serial. To run tests in parallel, add the option "-t"
 ```
 cd contrail-test; ./run_tests.sh -s -m -U -t
 ```
+
+To run ha_sanity tests along with sanity tests, use the below command line.
+```
+cd contrail-test; ./run_tests.sh -s -m -U -t -T ha_sanity
+```
+
 To run tests from a particular directory
 
 ```
