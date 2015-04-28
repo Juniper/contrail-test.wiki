@@ -16,7 +16,7 @@ On Ubuntu, virt-manager UI does not seem to provide good support to work with br
 Boot the VM from http://10.204.216.51/images/base-ovs-vm-qcow2.img 
 
     virt-install --virt-type kvm --name tor-vm1 --ram 1024 --disk path=<path-of-base-ovs-vm-qcow2.img>,format=qcow2  --network bridge=br0,mac=52:54:00:01:01:01  --noautoconsole --os-type=linux  --boot hd --graphics vnc,listen=0.0.0.0
-Make sure the VM gets a DHCP IP or assign an IP statically
+Make sure that the MAC Address, bridge name is specified correctly and check that the VM gets a DHCP IP or assign an IP statically
 Once the VM boots up, login as root:c0ntrail123, and run 
 
     rm -f /etc/openvswitch/*.db
@@ -37,6 +37,10 @@ Once the VM boots up, login as root:c0ntrail123, and run
 Note that the TOR IP above should be reachable from the Contrail ToR Agent and TSN
 
 # Simulating a BMS endpoint on the ToR
+
+The connection would look something like this 
+
+    Physical-network-----(TOR1)torport1-----nstap1(ns1)
 
 On the Openvswitch VM, netns namespaces will be used as BMS endpoints 
 
