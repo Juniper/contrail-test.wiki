@@ -15,7 +15,7 @@ On Ubuntu, virt-manager UI does not seem to provide good support to work with br
 
 Boot the VM from http://10.204.216.51/images/base-ovs-vm-qcow2.img 
 
-    virt-install --virt-type kvm --name ovs-vm1 --ram 1024 --disk path=<path-of-base-ovs-vm-qcow2.img>,format=qcow2  --network bridge=br0,mac=52:54:00:01:01:01  --noautoconsole --os-type=linux  --boot hd --graphics vnc,listen=0.0.0.0
+    virt-install --virt-type kvm --name tor-vm1 --ram 1024 --disk path=<path-of-base-ovs-vm-qcow2.img>,format=qcow2  --network bridge=br0,mac=52:54:00:01:01:01  --noautoconsole --os-type=linux  --boot hd --graphics vnc,listen=0.0.0.0
 Make sure the VM gets a DHCP IP or assign an IP statically
 Once the VM boots up, login as root:c0ntrail123, and run 
 
