@@ -7,7 +7,7 @@ On a Centos 6.5, I usually install the following
     yum groupinstall "Desktop" "Desktop Platform" "X Window System" "Fonts"
     yum install libvirt virt-manager kvm qemu-utils screen tigervnc-server tcpdump
 
-In virt-manager UI, goto Edit> Connection Details > Network Interfaces and create a bridge interface(say br0) and choose an existing interface (say eth0) to make it part of the bridge. br0 would then get the IP of eth0
+In virt-manager UI, goto Edit> Connection Details > Network Interfaces and create a bridge interface(say br0) and choose an existing interface (say eth0) to make it part of the bridge. br0 would then get the IP of eth0. The ovs VM could then pick this network to send/receive traffic
  
 On Ubuntu, virt-manager UI does not seem to provide good support to work with bridge interfaces
 
