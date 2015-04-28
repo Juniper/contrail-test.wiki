@@ -26,6 +26,7 @@ Once the VM boots up, login as root:c0ntrail123, and run
     ovsdb-server --pidfile --detach --log-file --remote punix:/var/run/openvswitch/db.sock --remote=db:hardware_vtep,Global,managers --remote ptcp:6632 /etc/openvswitch/ovs.db /etc/openvswitch/vtep.db
     ovs-vswitchd --log-file --detach --pidfile unix:/var/run/openvswitch/db.sock
     
+Set the ptcp port as desired. contrail-tor-agent has to be configured appropriately
 # Create the TOR
 
     cd ~/openvswitch-2.3.1
