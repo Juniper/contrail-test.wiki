@@ -1,5 +1,5 @@
 This document describes the bring-up of a openvswitch VM on a virt-manager. 
-This VM can then be used to perform Contrail Baremetal-integration tests 
+This VM can then be used to run ovsdb-server,vtep and simulate netns namespaces as BMS endpoints. Contrail Baremetal-integration tests could then be performed
 
 # Installation of basic packages
 On a Centos 6.5, I usually install the following 
