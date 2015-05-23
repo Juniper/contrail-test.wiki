@@ -32,7 +32,7 @@ Set the ptcp port as desired. contrail-tor-agent has to be configured appropriat
     cd ~/openvswitch-2.3.1
     ovs-vsctl add-br TOR1
     vtep-ctl add-ps TOR1
-    vtep-ctl set Physical_Switch tunnel_ips=<IP of the TOR> 
+    vtep-ctl set Physical_Switch TOR1 tunnel_ips=<IP of the TOR> 
     python vtep/ovs-vtep --log-file=/var/log/openvswitch/ovs-vtep.log --pidfile=/var/run/openvswitch/ovs-vtep.pid --detach TOR1
 
 Note that the TOR IP above should be reachable from the Contrail ToR Agent and TSN
