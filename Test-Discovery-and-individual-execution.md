@@ -1,5 +1,7 @@
 Following commands can be used to list all tests:
 
+    apt-get install python-nose
+    apt-get install python-testrepository
 
     cd contrail-test
     PYTHONPATH=$PATH:$PWD:$PWD/serial_scripts:$PWD:fixtures nosetests -v --collect-only
