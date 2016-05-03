@@ -2,7 +2,7 @@ We support two ways to run contrail-test
 
 * With docker
 
-See [contrail-test-ci wiki](https://github.com/Juniper/contrail-test-ci/wiki/How-to-use-contrail-test-ci-container) for details
+  See [contrail-test-ci wiki](https://github.com/Juniper/contrail-test-ci/wiki/How-to-use-contrail-test-ci-container) for details
 
 * Without docker
 
