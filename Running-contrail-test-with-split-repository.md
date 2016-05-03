@@ -43,16 +43,16 @@ Usage: ./install.sh install [OPTIONS] (contrail-test|contrail-test-ci)
  Example:
 
   $ ./install.sh install --test-repo https://github.com/hkumarmk/contrail-test --test-ref working
-        --ci-repo https://$GITUSER:$GITPASS@github.com/juniper/contrail-test-ci -e /tmp/export2
+        --ci-repo https://$GITUSER:$GITPASS@github.com/juniper/contrail-test-ci
         -u http://nodei16/contrail-install-packages_2.21-105~juno_all.deb contrail-test
 
   $ export SSHUSER=user1 SSHPASS=password
   $ ./install.sh install --test-repo https://github.com/hkumarmk/contrail-test --test-ref working
-     --ci-repo https://$GITUSER:$GITPASS@github.com/juniper/contrail-test-ci -e /tmp/export2
+     --ci-repo https://$GITUSER:$GITPASS@github.com/juniper/contrail-test-ci
      -u ssh://nodei16/var/cache/artifacts/contrail-install-packages_2.21-105~juno_all.deb contrail-test-ci
 ```
 
-Say below command will install contrail-test under /root/contrail-test from the repo https://github.com/juniper/contrail-test
+Below command will install contrail-test under /root/contrail-test from the repo https://github.com/juniper/contrail-test on a machine which already have contrail-install-packages setup.
 
 ```
 bash ./install.sh install -i /root/contrail-test/ contrail-test
