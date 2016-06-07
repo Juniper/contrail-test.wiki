@@ -32,7 +32,14 @@ The routes advertised from the control-node towards its peers such as MX-JUNOS s
 1. Only LLGR time intervals configured only in both GR Helper MX node and restarting contrail-control node
 1. Both GR and LLGR time intervals configured in both GR Helper MX node and restarting contrail-control node
 
-In all the above scenarios, GR and LLGR functionality must be verified in the helper mode to make sure that routes remain in the table until GR timer (and LLGR timer) expires as negotiated
+1. GR/LLGR is configured selectively for certain address families (or all address families) in MX JUNOS peer.
+
+In all the above scenarios,
+1. GR and LLGR functionality must be verified
+1. Routes should remain in the table until GR timer (and LLGR timer) expires as negotiated
+1. EndOfRib must be sent out by the restarting contrail-control node only _after_ at least BgpPeer::kMinEndOfRibSendTimeUsecs duration and at most BgpPeer::kMaxEndOfRibSendTimeUsecs duration.
+1. If number of updates to be sent out by the restarting node is not large, then EoR can be expected to be sent out pretty much after BgpPeer::kMinEndOfRibSendTimeUsecs duration. Otherwise, only after output queue is fully drained (Can be checked in introspect)
+1. GR and/or LLGR comes into effect only if GR is negotiated for all address 
 
 
 
