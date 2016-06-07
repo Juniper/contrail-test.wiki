@@ -3,7 +3,7 @@ GracefulRestart feature test plan is described in this document. More details ab
 **Release: 3.1**
 **Qualification: Beta Release (Not FCS)**
 
-##Acronyms
+**Acronyms**
 GR: Graceful Restart
 LLGR: Long Lived Graceful Restart
 
