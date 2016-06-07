@@ -11,7 +11,7 @@ GracefulRestart has two pieces embedded in it. One is **Graceful Restart Helper 
 
 Second piece is where in control-node itself restarts. In this scenario, called **GracefulRestart mode** with proper advertisements to bgp peers (before restart), one would like to avail the GR helper mode functionality provided by the peer (such as JUNOS-MX).
 
-##GracefulRestart
+###GracefulRestart Mode
 Configure GracefulRestart timer interval via web-ui/api in vnc_cfg.xsd schema under global-system-config
 Bring up the controller, peers and agents, and learn the routes
 Stop the control-node (service supervisor-control stop)
