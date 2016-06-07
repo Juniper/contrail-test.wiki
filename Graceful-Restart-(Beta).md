@@ -39,7 +39,9 @@ In all the above scenarios,
 1. Routes should remain in the table until GR timer (and LLGR timer) expires as negotiated
 1. EndOfRib must be sent out by the restarting contrail-control node only _after_ at least BgpPeer::kMinEndOfRibSendTimeUsecs duration and at most BgpPeer::kMaxEndOfRibSendTimeUsecs duration.
 1. If number of updates to be sent out by the restarting node is not large, then EoR can be expected to be sent out pretty much after BgpPeer::kMinEndOfRibSendTimeUsecs duration. Otherwise, only after output queue is fully drained (Can be checked in introspect)
-1. GR and/or LLGR comes into effect only if GR is negotiated for all address 
+1. GR and/or LLGR comes into effect only if GR is negotiated for all address families carried over the session
+1. Changes to negotiated list of families in GR should result in session closure (non-graceful)
+
 
 
 
