@@ -1,7 +1,7 @@
 GracefulRestart feature test plan is described in this document. More details about the feature itself are in [GracefulRestart wiki](https://github.com/Juniper/contrail-controller/wiki/Graceful-Restart).
 
 **Release: 3.1**
-**Qualification: Beta Release (Not FCS)**
+**Qualification: Beta (Not FCS)**
 
 **Acronyms**
 GR: Graceful Restart
@@ -30,6 +30,10 @@ The routes advertised from the control-node towards its peers such as MX-JUNOS s
 1. Only GR time intervals configured only in both GR Helper MX node and restarting contrail-control node
 1. Only LLGR time intervals configured only in both GR Helper MX node and restarting contrail-control node
 1. Both GR and LLGR time intervals configured in both GR Helper MX node and restarting contrail-control node
+
+In all the above scenarios, GR and LLGR functionality must be verified in the helper mode to make sure that routes remain in the table until GR timer (and LLGR timer) expires as negotiated
+
+
 
 
 
