@@ -35,6 +35,7 @@ The routes advertised from the control-node towards its peers such as MX-JUNOS s
 1. GR/LLGR is configured selectively for certain address families (or all address families) in MX JUNOS peer.
 
 In all the above scenarios,
+
 1. GR and LLGR functionality must be verified
 1. Routes should remain in the table until GR timer (and LLGR timer) expires as negotiated
 1. EndOfRib must be sent out by the restarting contrail-control node only _after_ at least BgpPeer::kMinEndOfRibSendTimeUsecs duration and at most BgpPeer::kMaxEndOfRibSendTimeUsecs duration.
