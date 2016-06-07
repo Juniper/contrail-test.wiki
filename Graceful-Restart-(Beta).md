@@ -19,17 +19,17 @@ Stop the control-node (service supervisor-control stop)
 The routes advertised from the control-node towards its peers such as MX-JUNOS should continue to remain in the peers as 'STALE'. Once the control-node comes back up, routes should get re-advertised and no longer should remain as stale in the bgp peers
 
 ## Events to test and verify
-Only GR time intervals configured only in DUT, the restarting contrail-control node
-Only LLGR time intervals configured only in DUT, the restarting contrail-control node
-Both GR and LLGR time intervals configured only in DUT, the restarting contrail-control node
+1. Only GR time intervals configured only in DUT, the restarting contrail-control node
+1. Only LLGR time intervals configured only in DUT, the restarting contrail-control node
+1. Both GR and LLGR time intervals configured only in DUT, the restarting contrail-control node
 
-Only GR time intervals configured only in MX Peer, the non restarting GR helper node
-Only LLGR time intervals configured only in MX Peer, the non restarting GR helper node
-Both GR and LLGR time intervals configured MX Peer, the non restarting GR helper node
+1. Only GR time intervals configured only in MX Peer, the non restarting GR helper node
+1. Only LLGR time intervals configured only in MX Peer, the non restarting GR helper node
+1. Both GR and LLGR time intervals configured MX Peer, the non restarting GR helper node
 
-Only GR time intervals configured only in both GR Helper MX node and restarting contrail-control node
-Only LLGR time intervals configured only in both GR Helper MX node and restarting contrail-control node
-Both GR and LLGR time intervals configured in both GR Helper MX node and restarting contrail-control node
+1. Only GR time intervals configured only in both GR Helper MX node and restarting contrail-control node
+1. Only LLGR time intervals configured only in both GR Helper MX node and restarting contrail-control node
+1. Both GR and LLGR time intervals configured in both GR Helper MX node and restarting contrail-control node
 
 
 
