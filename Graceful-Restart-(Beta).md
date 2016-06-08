@@ -39,7 +39,18 @@ In all the above scenarios,
 1. GR and/or LLGR comes into effect only if GR is negotiated for all address families carried over the session
 1. Changes to negotiated list of families in GR should result in session closure (non-graceful)
 
+###GracefulRestart Helper Mode
 
+This is the more complicated mode of the two. In this mode, if GR is negotiated in a session, then routes received by a peer are kept intact even after a session goes down. The routes are managed using the standard mark and sweep approach.
+
+**Events to test and verify**
+
+1. All scenarios listed above are applicable with restart applied to the peer (not DUT control-node)
+2. When GR/LLGR is in effect, routes must be verified to for proper flags and path attributes (e.g. LLGR_STALE attribute)
+3. Best path selection must be verified for LLGR_STALE paths which are to be less preferred
+4. Nested closure where in sessions flap before they reach stable state (before GR and/or LLGR timers expire). Goal is to retain the routes as long as applicable in order to minimize impact to the traffic flow
+5. Configuration changes while GR in effect (in DUT and/or in Peers) such as admin-down, families negotiated, GR configuration itself, etc.
+6. 
 
 
 
