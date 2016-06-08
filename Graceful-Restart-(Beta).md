@@ -45,12 +45,16 @@ This is the more complicated mode of the two. In this mode, if GR is negotiated 
 
 **Events to test and verify**
 
-1. All scenarios listed above are applicable with restart applied to the peer (not DUT control-node)
-2. When GR/LLGR is in effect, routes must be verified to for proper flags and path attributes (e.g. LLGR_STALE attribute)
-3. Best path selection must be verified for LLGR_STALE paths which are to be less preferred
-4. Nested closure where in sessions flap before they reach stable state (before GR and/or LLGR timers expire). Goal is to retain the routes as long as applicable in order to minimize impact to the traffic flow
-5. Configuration changes while GR in effect (in DUT and/or in Peers) such as admin-down, families negotiated, GR configuration itself, etc.
-6. 
+1. All scenarios listed above are applicable with restart step applied to the peer (not DUT control-node)
+1. When GR/LLGR is in effect, routes must be verified to for proper flags and path attributes (e.g. LLGR_STALE attribute)
+1. Best path selection must be verified for LLGR_STALE paths which are to be less preferred
+1. Nested closure where in sessions flap before they reach stable state (before GR and/or LLGR timers expire). Goal is to retain the routes as long as applicable in order to minimize impact to the traffic flow
+1. Configuration changes while GR in effect (in DUT and/or in Peers) such as admin-down, families negotiated, GR configuration itself, etc.
+1. control-node restart while in the midst of GR helper mode for one or more bgp and/or xmpp peers (There should be no crash and restart should happen quickly and gracefully)
+1. Agents subscribe to overlapping and non-overlapping subset of networks after restart
+1. Agents send overlapping and non-overlapping subset of routes after restart
+1. Routing Instance deletion or modification in the midst of GR helper mode (when agent is down or just coming up)
+1. Route Target configuration changes before, during and after GR helper mode is in effect 
 
 
 
