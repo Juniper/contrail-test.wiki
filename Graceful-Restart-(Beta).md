@@ -27,8 +27,8 @@ The routes advertised from the control-node towards its peers such as MX-JUNOS s
 1. Only GR time intervals configured only in both GR Helper MX node and restarting contrail-control node
 1. Only LLGR time intervals configured only in both GR Helper MX node and restarting contrail-control node
 1. Both GR and LLGR time intervals configured in both GR Helper MX node and restarting contrail-control node
-
 1. GR/LLGR is configured selectively for certain address families (or all address families) in MX JUNOS peer.
+1. Session reset due to cold reboots, warm reboots, process restarts, config changes, etc.
 
 In all the above scenarios,
 
@@ -63,7 +63,6 @@ graceful_restart_test attempts to test many of the following scenarios in [UT](h
 
 Bring up n_agents and n_peers in n_instances_ and advertise n_routes (v4 and v6) in each connection
 Verify that (n_agents + n_peers) * n_instances_ * n_routes_ routes are received in peer in each instance
- * Subset * picked serially/randomly
 
 * Subset of agents/peers support GR
 * Subset of routing-instances are deleted before, during and after GR
