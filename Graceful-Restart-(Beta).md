@@ -58,18 +58,20 @@ This is the more complicated mode of the two. In this mode, if GR is negotiated 
 
 ###graceful_restart_test attempts to test many of the following scenarios in [UT](https://github.com/Juniper/contrail-controller/blob/master/src/bgp/test/graceful_restart_test.cc#L970). But those tests are equally applicable to systest environment as well
 
-// Bring up n_agents and n_peers in n_instances_ and advertise n_routes (v4 and v6) in each connection
-// Verify that (n_agents + n_peers) * n_instances_ * n_routes_ routes are received in peer in each instance
-// * Subset * picked serially/randomly
-// Subset of agents/peers support GR
-// Subset of routing-instances are deleted before, during and after GR
-// Subset of agents/peers go down permanently (Triggered from agents)
-// Subset of agents/peers flip (go down and come back up) (Triggered from agents)
-// Subset of agents/peers go down permanently (Triggered from control-node)
-// Subset of agents flip/peers (Triggered from control-node)
-//     Subset of subscriptions after restart
-//     Subset of routes are [re]advertised after restart
-//     Subset of routing-instances are deleted (during GR)
+
+Bring up n_agents and n_peers in n_instances_ and advertise n_routes (v4 and v6) in each connection
+Verify that (n_agents + n_peers) * n_instances_ * n_routes_ routes are received in peer in each instance
+ * Subset * picked serially/randomly
+
+* Subset of agents/peers support GR
+* Subset of routing-instances are deleted before, during and after GR
+* Subset of agents/peers go down permanently (Triggered from agents)
+* Subset of agents/peers flip (go down and come back up) (Triggered from agents)
+* Subset of agents/peers go down permanently (Triggered from control-node)
+* Subset of agents flip/peers (Triggered from control-node)
+*   Subset of subscriptions after restart
+*   Subset of routes are [re]advertised after restart
+*   Subset of routing-instances are deleted (during GR)
 
 
 
