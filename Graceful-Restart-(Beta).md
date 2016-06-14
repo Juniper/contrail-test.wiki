@@ -55,6 +55,7 @@ This is the more complicated mode of the two. In this mode, if GR is negotiated 
 1. Agents send overlapping and non-overlapping subset of routes after restart
 1. Routing Instance deletion or modification in the midst of GR helper mode (when agent is down or just coming up)
 1. Route Target configuration changes before, during and after GR helper mode is in effect 
+1. GR Helper mode disable/enable for BGP and/or XMPP
 
 **UnitTest**
 
