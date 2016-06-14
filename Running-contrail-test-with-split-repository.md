@@ -43,14 +43,14 @@ Usage: ./install.sh install [OPTIONS] (contrail-test|contrail-test-ci)
 
   # Install contrail-test on a node which doesnt have contrail-install-packages setup (-u is required in this case)
 
-  $ ./install.sh install --test-repo https://github.com/hkumarmk/contrail-test --test-ref working
-        --ci-repo https://$GITUSER:$GITPASS@github.com/juniper/contrail-test-ci
+  $ ./install.sh install --test-repo https://github.com/juniper/contrail-test --test-ref working
+        --ci-repo https://github.com/juniper/contrail-test-ci
         -u http://nodei16/contrail-install-packages_2.21-105~juno_all.deb contrail-test
 
   # Install contrail-test-ci
   $ export SSHUSER=user1 SSHPASS=password
-  $ ./install.sh install --test-repo https://github.com/hkumarmk/contrail-test --test-ref working
-     --ci-repo https://$GITUSER:$GITPASS@github.com/juniper/contrail-test-ci
+  $ ./install.sh install --test-repo https://github.com/juniper/contrail-test --test-ref working
+     --ci-repo https://github.com/juniper/contrail-test-ci
      -u ssh://nodei16/var/cache/artifacts/contrail-install-packages_2.21-105~juno_all.deb contrail-test-ci
 
   # Install contrail-test under custom install directory and the machine already have contrail-install-packages setup.
