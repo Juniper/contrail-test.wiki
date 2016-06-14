@@ -75,7 +75,7 @@ Verify that (n_agents + n_peers) * n_instances_ * n_routes_ routes are received 
 *   Subset of routes are [re]advertised after restart
 *   Subset of routing-instances are deleted (during GR)
 
-**Misc tasks
+***Misc tasks
 
 * Profile contrail-control using gprof and get performance data
 * Profile contrail-control using Valgrind and get info about memory leaks, corruptions, etc.
