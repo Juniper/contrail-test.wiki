@@ -1,6 +1,6 @@
 GracefulRestart feature test plan is described in this document. More details about the feature itself are in [GracefulRestart wiki](https://github.com/Juniper/contrail-controller/wiki/Graceful-Restart).
 
-**Release: 3.1**
+### Release: 3.1
 **Qualification: Beta (Not FCS)**
 
 GracefulRestart (GR) has two pieces embedded in it. One is **Graceful Restart Helper mode** where in controller keeps routes of all of its bgp peers and xmpp agents even if the session goes down (for certain period). If and when the session comes back up, routes are cleaned up using the standard mark and sweep approach. In this scenario, the control-node itself does not undergo any restart per se.
@@ -63,7 +63,7 @@ This is the more complicated mode of the two. In this mode, if GR is negotiated 
 1. Route Target configuration changes before, during and after GR helper mode is in effect 
 1. GR Helper mode disable/enable for BGP and/or XMPP
 
-**UnitTest**
+**[UnitTest](https://github.com/Juniper/contrail-controller/blob/master/src/bgp/test/graceful_restart_test.cc#L1180)**
 
 graceful_restart_test attempts to test many of the following scenarios in [UT](https://github.com/Juniper/contrail-controller/blob/master/src/bgp/test/graceful_restart_test.cc#L970). But those tests are equally applicable to systest environment as well
 
