@@ -1,7 +1,7 @@
 Following commands can be used to list all tests:
 
     apt-get install python-nose python-testrepository python-pyvmomi
-    pip install -y junos-eznc tabulate
+    pip install junos-eznc tabulate
 
     cd contrail-test
     PYTHONPATH=$PATH:$PWD:$PWD/serial_scripts:$PWD:fixtures nosetests -v --collect-only
