@@ -17,7 +17,7 @@
 * config_wait_time: Not configured
 * event: service contrail-vrouter-agent restart
 * New pings (new flows): Works after ~8s (100% loss before that)
-* running successful ping: 9s Loss after which ping resumed
+* running successful flood ping: 9s Loss after which ping resumed
     1. 127266 packets transmitted, 126763 received, 0.40% packet loss, time 39803ms
 
 Few crashes seen at different times when "service contrail-vrouter-agent restart" was executed
