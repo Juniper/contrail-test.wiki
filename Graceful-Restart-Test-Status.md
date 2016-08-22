@@ -29,3 +29,24 @@ Found couple of memory leaks in contrail-vrouter-agent process
 
 * [~90 bytes in AgentPath::ReorderCompositeNH, raised new bug 1615147](https://bugs.launchpad.net/juniperopenstack/+bug/1615147)
 * [40K+ bytes in DnsHandler::HandleDefaultDnsRequest raised new bug 1615730](https://bugs.launchpad.net/juniperopenstack/+bug/1615730)
+
+**Design issue(Email from Nischal)**
+```
+Hi Praveen/Prabhjot,
+
+We will need to preserve the label(s) advertised for each route. Otherwise, vRouter
+can black hole traffic or even worse, mis-direct it to an incorrect VMI. We realized this
+when trying to brainstorm about the root cause of the 17 sec packet loss that Ananth
+reported.
+
+Per discussion with Harshad and Ashish, this means that agent needs to preserve all
+interface, nh, vrf and other indices as well as labels. We can postpone/delay the effort
+of doing a proper audit, but we still need to ensure that we have non-stop forwarding.
+IOW, we should drop traffic only when we decide to blow away old FIB state in the
+vRouter and program new state, not prior to that event.
+
+We can have a meeting to discuss this further early next week.
+
+-Nischal
+```
+
