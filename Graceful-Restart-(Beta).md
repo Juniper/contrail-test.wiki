@@ -88,3 +88,34 @@ Verify that (n_agents + n_peers) * n_instances_ * n_routes_ routes are received 
 * Run code-coverage against contrail-control daemon to get coverage data
 
 
+**Test Status**
+1 controller node  and 35 VMs in each of the 2 compute nodes
+
+GR helper enabled
+=================
+config_wait_time: 5s
+event: service contrail-vrouter-agent restart
+New pings (new flows): Works after ~9s (100% loss before that)
+running sucessful ping: minimal impact
+123654 packets transmitted, 123210 received, 0% packet loss, time 38600ms
+
+GR helper disabled
+==================
+config_wait_time: Not configured
+event: service contrail-vrouter-agent restart
+New pings (new flows): Works after ~8s (100% loss before that)
+running sucessful ping: 9s Loss
+127266 packets transmitted, 126763 received, 0% packet loss, time 39803ms
+
+Couple of crashes seen at different times during restart
+
+(Only with production binary)[https://bugs.launchpad.net/juniperopenstack/+bug/1615149]
+
+(With debug binary)[https://bugs.launchpad.net/juniperopenstack/+bug/1528806]
+
+Found couple of memory leaks
+(~90 bytes in AgentPath::ReorderCompositeNH)[https://bugs.launchpad.net/juniperopenstack/+bug/1615147]
+(40K+ bytes in DnsHandler::HandleDefaultDnsRequest)[https://bugs.launchpad.net/juniperopenstack/+bug/1615730]
+
+
+
