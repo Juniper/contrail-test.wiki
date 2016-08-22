@@ -51,3 +51,35 @@ We can have a meeting to discuss this further early next week.
 -Nischal
 ```
 
+** Helper code to create VNs and VMs **
+
+```
+#!/usr/bin/env ruby
+
+@vn_prefix = "network_"
+@vm_prefix = "vm_"
+@vns = 10
+@vms_per_vn = 5
+
+def create_networks
+    1.upto(@vns) { |i|
+        net = "#{@vn_prefix}#{i}"
+        `neutron net-create #{net}`
+        `neutron subnet-create #{net} 192.168.#{i}.0/24`
+    }
+end
+
+def create_vms
+    1.upto(@vns) { |i|
+        net = "#{@vn_prefix}#{i}"
+        1.upto(@vms) { |j|
+            next if `neutron net-show #{net} --fields id -f shell` !~ /^id\"([\h\-]+)\"$/
+            puts $1
+            next
+            `nova boot --image ubuntu-xenial --flavor m1.utiny --key_name contrail --poll --nic net-id=bbef67b5-eb48-412a-8e8b-b3ad745bd268 --availability-zone nova:a6s1 u-a6s1-vn#{i}-vm#{vm}#{j}`
+        }
+    }
+end
+
+```
+
