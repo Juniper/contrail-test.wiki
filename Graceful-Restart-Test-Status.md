@@ -20,11 +20,11 @@ Setup: 1 controller node  and ~35 VMs in each of the 2 compute nodes
 
 Few crashes seen at different times when "service contrail-vrouter-agent restart" was executed
 
-* [Only with production contrail-vrouter-agent binary, in IndexVector<MplsLabel>::Update](https://bugs.launchpad.net/juniperopenstack/+bug/1615149)
+* [Only with production contrail-vrouter-agent binary, in IndexVector<MplsLabel>::Update, raised new bug 1615149](https://bugs.launchpad.net/juniperopenstack/+bug/1615149)
 * [With debug contrail-vrouter-agent binary in Pkt0Interface::InitControlInterface, existing issue raised in 2015-12-23](https://bugs.launchpad.net/juniperopenstack/+bug/1528806)
-* [Only with production contrail-control binary, fixed](https://bugs.launchpad.net/juniperopenstack/+bug/1614770)
+* [Only with production contrail-control binary, fixed via new bug 1614770](https://bugs.launchpad.net/juniperopenstack/+bug/1614770)
 
 Found couple of memory leaks in contrail-vrouter-agent process
 
-* [~90 bytes in AgentPath::ReorderCompositeNH](https://bugs.launchpad.net/juniperopenstack/+bug/1615147)
-* [40K+ bytes in DnsHandler::HandleDefaultDnsRequest](https://bugs.launchpad.net/juniperopenstack/+bug/1615730)
+* [~90 bytes in AgentPath::ReorderCompositeNH, raised new bug 1615147](https://bugs.launchpad.net/juniperopenstack/+bug/1615147)
+* [40K+ bytes in DnsHandler::HandleDefaultDnsRequest raised new bug 1615730](https://bugs.launchpad.net/juniperopenstack/+bug/1615730)
