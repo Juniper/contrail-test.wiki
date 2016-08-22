@@ -4,7 +4,7 @@
 * [GracefulRestart Functional specifications](https://github.com/Juniper/contrail-controller/wiki/Graceful-Restart)
 * [GracefulRestart Tentative test plan](https://github.com/Juniper/contrail-test/wiki/Graceful-Restart)
 
-***GR helper enabled***
+***GR helper enabled in contrail-control***
 
 * config_wait_time: 5s
 * event: service contrail-vrouter-agent restart
@@ -13,7 +13,7 @@
 * running successful flood ping: minimal impact
     1. 123654 packets transmitted, 123210 received, 0.36% packet loss, time 38600ms
 
-***GR helper disabled***
+***GR helper disabled in contrail-control***
 
 * config_wait_time: Not configured
 * event: service contrail-vrouter-agent restart
