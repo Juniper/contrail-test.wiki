@@ -51,7 +51,7 @@ We can have a meeting to discuss this further early next week.
 -Nischal
 ```
 
-** Helper code to create VNs and VMs **
+**Helper code to create VNs and VMs**
 
 ```
 #!/usr/bin/env ruby
