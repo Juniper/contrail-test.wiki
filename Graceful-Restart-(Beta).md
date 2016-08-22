@@ -111,11 +111,11 @@ Verify that (n_agents + n_peers) * n_instances_ * n_routes_ routes are received 
 
 Couple of crashes seen at different times during restart
 
-* [Only with production agent binary, in IndexVector<MplsLabel>::Update](https://bugs.launchpad.net/juniperopenstack/+bug/1615149)
-* [With debug agent binary in Pkt0Interface::InitControlInterface](https://bugs.launchpad.net/juniperopenstack/+bug/1528806)
+* [Only with production contrail-vrouter-agent binary, in IndexVector<MplsLabel>::Update](https://bugs.launchpad.net/juniperopenstack/+bug/1615149)
+* [With debug contrail-vrouter-agent binary in Pkt0Interface::InitControlInterface](https://bugs.launchpad.net/juniperopenstack/+bug/1528806)
 * [Only with production contrail-control binary, fixed](https://bugs.launchpad.net/juniperopenstack/+bug/1614770)
 
-Found couple of memory leaks
+Found couple of memory leaks in contrail-vrouter-agent process
 
 * [~90 bytes in AgentPath::ReorderCompositeNH](https://bugs.launchpad.net/juniperopenstack/+bug/1615147)
 * [40K+ bytes in DnsHandler::HandleDefaultDnsRequest](https://bugs.launchpad.net/juniperopenstack/+bug/1615730)
