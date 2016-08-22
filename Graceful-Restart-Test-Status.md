@@ -20,7 +20,7 @@
 * running successful ping: 9s Loss
   127266 packets transmitted, 126763 received, 0.40% packet loss, time 39803ms
 
-Couple of crashes seen at different times during restart
+Few crashes seen at different times during restart
 
 * [Only with production contrail-vrouter-agent binary, in IndexVector<MplsLabel>::Update](https://bugs.launchpad.net/juniperopenstack/+bug/1615149)
 * [With debug contrail-vrouter-agent binary in Pkt0Interface::InitControlInterface](https://bugs.launchpad.net/juniperopenstack/+bug/1528806)
