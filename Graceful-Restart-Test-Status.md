@@ -8,7 +8,7 @@
 * config_wait_time: 5s
 * event: service contrail-vrouter-agent restart
 * New pings (new flows): Works after ~9s (100% loss before that)
-  This increased further if config_wait_time was larger... (as vrouter is reset only after this timer expires, causing delays in new flow setups)
+  This increased further to ~17s when config_wait_time was larger (15s) (as vrouter is reset only after this timer expires, causing delays in new flow setups)
 * running successful ping: minimal impact
 *   123654 packets transmitted, 123210 received, 0.36% packet loss, time 38600ms
 
