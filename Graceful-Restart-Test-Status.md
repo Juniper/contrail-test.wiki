@@ -33,8 +33,9 @@ Found couple of memory leaks in contrail-vrouter-agent process
 * [40K+ bytes in DnsHandler::HandleDefaultDnsRequest raised new bug 1615730](https://bugs.launchpad.net/juniperopenstack/+bug/1615730)
 
 **Outstanding fixes**
-[Send EndOfRib for routes from control-node to agents](https://review.opencontrail.org/#/c/23303/)
-[Delay Vrouter reset after contrail-vrouter-agent restart](https://github.com/rombie/contrail-controller/commit/4c9da4bbaab993cb8ecd4d897c2fcaeed481da1d)
+
+* [Send EndOfRib for routes from control-node to agents](https://review.opencontrail.org/#/c/23303/)
+* [Delay Vrouter reset after contrail-vrouter-agent restart](https://github.com/rombie/contrail-controller/commit/4c9da4bbaab993cb8ecd4d897c2fcaeed481da1d)
 
 
 **Design issue (Email from Nischal)**
