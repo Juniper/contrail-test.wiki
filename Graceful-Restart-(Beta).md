@@ -111,9 +111,9 @@ Verify that (n_agents + n_peers) * n_instances_ * n_routes_ routes are received 
 
 Couple of crashes seen at different times during restart
 
-[Only with production binary](https://bugs.launchpad.net/juniperopenstack/+bug/1615149)
+[Only with production binary, in <IndexVector<MplsLabel>::Update](https://bugs.launchpad.net/juniperopenstack/+bug/1615149)
 
-[With debug binary](https://bugs.launchpad.net/juniperopenstack/+bug/1528806)
+[With debug binary in Pkt0Interface::InitControlInterface](https://bugs.launchpad.net/juniperopenstack/+bug/1528806)
 
 Found couple of memory leaks
 
