@@ -61,7 +61,17 @@ We can have a meeting to discuss this further early next week.
 @vns = 10
 @vms_per_vn = 5
 
-def create_networks
+def setup_image
+    `sshpass -p c0ntrail123 scp /cs-shared/ananth/images/xenial-server-cloudimg-amd64-disk1.img root@10.84.13.20:.`
+    `glance image-create --container-format bare --disk-format qcow2 --file xenial-server-cloudimg-amd64-disk1.img --progress --name ubuntu-xenial`
+    `nova flavor-create --is-public True m1.utiny 6 512 10 1`
+end
+
+def setup_keypair
+    `nova keypair-add contrail > contrail.pem`   
+end
+
+def setup_networks
     1.upto(@vns) { |i|
         net = "#{@vn_prefix}#{i}"
         `neutron net-create #{net}`
@@ -69,7 +79,7 @@ def create_networks
     }
 end
 
-def create_vms
+def setup_vms
     1.upto(@vns) { |i|
         net = "#{@vn_prefix}#{i}"
         1.upto(@vms) { |j|
@@ -80,6 +90,5 @@ def create_vms
         }
     }
 end
-
 ```
 
