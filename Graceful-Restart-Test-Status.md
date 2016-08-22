@@ -21,7 +21,7 @@ Setup: 1 controller node  and ~35 VMs in each of the 2 compute nodes
 Few crashes seen at different times when "service contrail-vrouter-agent restart" was executed
 
 * [Only with production contrail-vrouter-agent binary, in IndexVector<MplsLabel>::Update](https://bugs.launchpad.net/juniperopenstack/+bug/1615149)
-* [With debug contrail-vrouter-agent binary in Pkt0Interface::InitControlInterface](https://bugs.launchpad.net/juniperopenstack/+bug/1528806)
+* [With debug contrail-vrouter-agent binary in Pkt0Interface::InitControlInterface, existing issue raised in 2015-12-23](https://bugs.launchpad.net/juniperopenstack/+bug/1528806)
 * [Only with production contrail-control binary, fixed](https://bugs.launchpad.net/juniperopenstack/+bug/1614770)
 
 Found couple of memory leaks in contrail-vrouter-agent process
