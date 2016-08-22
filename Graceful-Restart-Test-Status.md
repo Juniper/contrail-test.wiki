@@ -30,7 +30,7 @@ Found couple of memory leaks in contrail-vrouter-agent process
 * [~90 bytes in AgentPath::ReorderCompositeNH, raised new bug 1615147](https://bugs.launchpad.net/juniperopenstack/+bug/1615147)
 * [40K+ bytes in DnsHandler::HandleDefaultDnsRequest raised new bug 1615730](https://bugs.launchpad.net/juniperopenstack/+bug/1615730)
 
-**Design issue(Email from Nischal)**
+**Design issue (Email from Nischal)**
 ```
 Hi Praveen/Prabhjot,
 
