@@ -58,7 +58,7 @@ We can have a meeting to discuss this further early next week.
 -Nischal
 ```
 
-**GR Enable/Disable for ISSU ?**
+**[GR Enable/Disable for ISSU ?](http://www.opencontrail.org/opencontrail-in-service-software-upgrade/)**
 
 **Helper code to create VNs and VMs**
 
