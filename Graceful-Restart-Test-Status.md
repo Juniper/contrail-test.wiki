@@ -2,7 +2,7 @@
 
 * [Setup: 1 controller node  and ~35 VMs in each of the 2 compute nodes](http://10.84.13.20:8080)
 * [GR Tentative test plan](https://github.com/Juniper/contrail-test/wiki/Graceful-Restart)
-* [GracefulRestart Functional spec](https://github.com/Juniper/contrail-controller/wiki/Graceful-Restart)
+* [GracefulRestart Functional specifications](https://github.com/Juniper/contrail-controller/wiki/Graceful-Restart)
 
 ***GR helper enabled***
 
