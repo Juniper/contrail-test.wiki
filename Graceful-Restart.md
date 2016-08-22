@@ -1,4 +1,4 @@
-GracefulRestart feature test plan is described in this document. More details about the feature itself are in [GracefulRestart Functional Spec](https://github.com/Juniper/contrail-controller/wiki/Graceful-Restart).
+GracefulRestart feature test plan is described in this document. More details about the feature itself are in [GracefulRestart Functional Specifications](https://github.com/Juniper/contrail-controller/wiki/Graceful-Restart).
 
 ### Release: 3.2
 
