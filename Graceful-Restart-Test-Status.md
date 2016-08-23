@@ -68,36 +68,44 @@ We can have a meeting to discuss this further early next week.
 @vn_prefix = "network_"
 @vm_prefix = "vm_"
 @vns = 10
-@vms_per_vn = 5
+@vms_per_vn = 2
 
 def setup_image
-    `sshpass -p c0ntrail123 scp /cs-shared/ananth/images/xenial-server-cloudimg-amd64-disk1.img root@10.84.13.20:.`
-    `glance image-create --container-format bare --disk-format qcow2 --file xenial-server-cloudimg-amd64-disk1.img --progress --name ubuntu-xenial`
-    `nova flavor-create --is-public True m1.utiny 6 512 10 1`
+    puts `sshpass -p c0ntrail123 scp /cs-shared/ananth/images/xenial-server-cloudimg-amd64-disk1.img root@10.84.13.20:.`
+    puts `glance image-create --container-format bare --disk-format qcow2 --file xenial-server-cloudimg-amd64-disk1.img --progress --name ubuntu-xenial`
+    puts `nova flavor-create --is-public True m1.utiny 6 512 10 1`
 end
 
 def setup_keypair
-    `nova keypair-add contrail > contrail.pem`   
+    puts `nova keypair-add contrail > contrail.pem`   
 end
 
 def setup_networks
     1.upto(@vns) { |i|
         net = "#{@vn_prefix}#{i}"
-        `neutron net-create #{net}`
-        `neutron subnet-create #{net} 192.168.#{i}.0/24`
+        puts `neutron net-create #{net}`
+        puts `neutron subnet-create #{net} 192.168.#{i}.0/24`
     }
 end
 
 def setup_vms
     1.upto(@vns) { |i|
         net = "#{@vn_prefix}#{i}"
-        1.upto(@vms) { |j|
-            next if `neutron net-show #{net} --fields id -f shell` !~ /^id\"([\h\-]+)\"$/
-            puts $1
-            next
-            `nova boot --image ubuntu-xenial --flavor m1.utiny --key_name contrail --poll --nic net-id=bbef67b5-eb48-412a-8e8b-b3ad745bd268 --availability-zone nova:a6s1 u-a6s1-vn#{i}-vm#{vm}#{j}`
+        cmd = "neutron net-show #{net} --fields id -f shell"
+        o = `#{cmd}`
+        next if o.chomp !~ /\"([a-z0-9\-]+)\"/
+        net_id = $1
+        1.upto(@vms_per_vn) { |j|
+            puts `nova boot --image ubuntu-xenial --flavor m1.utiny --key_name contrail --poll --nic net-id=#{net_id} --availability-zone nova:a6s20 u-a6s20-vn#{i}-vm#{j}`
+            puts `nova boot --image ubuntu-xenial --flavor m1.utiny --key_name contrail --poll --nic net-id=#{net_id} --availability-zone nova:a6s1 u-a6s1-vn#{i}-vm#{j}`
+            puts `nova boot --image ubuntu-xenial --flavor m1.utiny --key_name contrail --poll --nic net-id=#{net_id} --availability-zone nova:a5s3 u-a5s3-vn#{i}-vm#{j}`
         }
     }
 end
+
+# setup_image
+# setup_keypair
+# setup_networks
+setup_vms
 ```
 
