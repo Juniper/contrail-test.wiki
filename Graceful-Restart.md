@@ -6,6 +6,8 @@ GracefulRestart (GR) has two pieces embedded in it. One is **Graceful Restart He
 
 Second piece is where in control-node itself restarts. In this scenario, called **GracefulRestart mode** with proper advertisements to bgp peers (before restart), one would like to avail the GR helper mode functionality provided by the peer (such as JUNOS-MX).
 
+[Status](https://github.com/Juniper/contrail-test/wiki/Graceful-Restart-Test-Status)
+
 ### Reference
 * [GracefulRestart wiki](https://github.com/Juniper/contrail-controller/wiki/Graceful-Restart)
 * GracefulRestart for BGP (and XMPP) follows [RFC4724](https://tools.ietf.org/html/rfc4724) specifications
