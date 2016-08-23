@@ -1,6 +1,6 @@
 **Test Status**
 
-* [Setup: 3 controller nodes  and 14 VMs in each of the 3 compute nodes](http://10.84.13.20:8080)
+* [Setup: 3 controller nodes  and 20 VMs in each of the 3 compute nodes](http://10.84.13.20:8080)
 * [GracefulRestart Functional specifications](https://github.com/Juniper/contrail-controller/wiki/Graceful-Restart)
 * [GracefulRestart Tentative test plan](https://github.com/Juniper/contrail-test/wiki/Graceful-Restart)
 
