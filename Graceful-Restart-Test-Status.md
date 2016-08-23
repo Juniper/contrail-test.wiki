@@ -64,8 +64,9 @@ We can have a meeting to discuss this further early next week.
     2. EndOfRib Marker for routes from control-node to agent
     3. EndOfRib Marker for routes from agent to control-node
     4. EndOfRib marker be sent per table (per instance) (Currently it is global and hence keeps implementation simpler)
-* Should preserve labels, vrf-id across agent restart
-* Should preserve ifindex across agent restart
+* Preserve labels, vrf-id across agent restart (Refer to email snippet above)
+* Preserve ifindex across agent restart
+* GR Helper mode is currently configurable in /etc/contrail/contrail-control.conf (Should we add this to schema? We already have GR time values configurable via schema)
 
 **Helper code to create VNs and VMs**
 
