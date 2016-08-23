@@ -56,7 +56,16 @@ We can have a meeting to discuss this further early next week.
 -Nischal
 ```
 
-**[GR Enable/Disable for ISSU ?](http://www.opencontrail.org/opencontrail-in-service-software-upgrade/)**
+**Questions**
+
+* [GR Enable/Disable for ISSU ?](http://www.opencontrail.org/opencontrail-in-service-software-upgrade/)*
+* EndOfRib
+    1. EndOfRib Marker for configs from control-node to agent
+    2. EndOfRib Marker for routes from control-node to agent
+    3. EndOfRib Marker for routes from agent to control-node
+    4. EndOfRib marker be sent per table (per instance) (Currently it is global and hence keeps implementation simpler)
+* Should preserve labels, vrf-id across agent restart
+* Should preserve ifindex across agent restart
 
 **Helper code to create VNs and VMs**
 
