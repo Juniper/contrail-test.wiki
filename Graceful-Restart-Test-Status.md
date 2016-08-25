@@ -76,15 +76,10 @@ We can have a meeting to discuss this further early next week.
 @vn_prefix = "network_"
 @vm_prefix = "vm_"
 @vns = 10
-@vms_per_vn = 2
+@vms_per_vn = 6
 
-def setup_image
-    puts `sshpass -p c0ntrail123 scp /cs-shared/ananth/images/xenial-server-cloudimg-amd64-disk1.img root@10.84.13.20:.`
-    puts `glance image-create --container-format bare --disk-format qcow2 --file xenial-server-cloudimg-amd64-disk1.img --progress --name ubuntu-xenial`
+def setup_misc
     puts `nova flavor-create --is-public True m1.utiny 6 512 10 1`
-end
-
-def setup_keypair
     puts `nova keypair-add contrail > contrail.pem`   
 end
 
@@ -96,7 +91,16 @@ def setup_networks
     }
 end
 
-def setup_vms
+def setup_vm_image
+    puts `sshpass -p c0ntrail123 scp /cs-shared/ananth/images/xenial-server-cloudimg-amd64-disk1.img root@10.84.13.20:.`
+    puts `glance image-create --container-format bare --disk-format qcow2 --file xenial-server-cloudimg-amd64-disk1.img --progress --name ubuntu-xenial`
+end
+
+def setup_docker_image
+    `bash -c "cd /opt/contrail/utils; fab add_images:phusion-baseimage-enablesshd"`
+end
+
+def setup_instances (image = "phusion-baseimage-enablesshd")
     1.upto(@vns) { |i|
         net = "#{@vn_prefix}#{i}"
         cmd = "neutron net-show #{net} --fields id -f shell"
@@ -104,16 +108,19 @@ def setup_vms
         next if o.chomp !~ /\"([a-z0-9\-]+)\"/
         net_id = $1
         1.upto(@vms_per_vn) { |j|
-            puts `nova boot --image ubuntu-xenial --flavor m1.utiny --key_name contrail --poll --nic net-id=#{net_id} --availability-zone nova:a6s20 u-a6s20-vn#{i}-vm#{j}`
-            puts `nova boot --image ubuntu-xenial --flavor m1.utiny --key_name contrail --poll --nic net-id=#{net_id} --availability-zone nova:a6s1 u-a6s1-vn#{i}-vm#{j}`
-            puts `nova boot --image ubuntu-xenial --flavor m1.utiny --key_name contrail --poll --nic net-id=#{net_id} --availability-zone nova:a5s3 u-a5s3-vn#{i}-vm#{j}`
+            puts `nova boot --image #{image} --flavor m1.utiny --key_name contrail --poll --nic net-id=#{net_id} --availability-zone nova:a6s20 u-a6s20-vn#{i}-vm#{j}`
+            puts `nova boot --image #{image} --flavor m1.utiny --key_name contrail --poll --nic net-id=#{net_id} --availability-zone nova:a6s1 u-a6s1-vn#{i}-vm#{j}`
         }
     }
 end
 
-# setup_image
-# setup_keypair
-# setup_networks
-setup_vms
+def setup
+    setup_misc
+    setup_networks
+    setup_docker_image
+end
+
+# setup
+setup_instances("phusion-baseimage-enablesshd")
 ```
 
